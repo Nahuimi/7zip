@@ -45,7 +45,7 @@ private:
 
   CArchive _arc;
 
-  CMyComPtr2_Create<ICompressCoder, NCompress::CCopyCoder> copyCoder;
+  NCompress::CCopyCoderBase copyCoder;
 
   UInt32 GetCurrentCodePage() const
     { return _forceCodePage ? _specifiedCodePage : _autoCodePage_Value; }
